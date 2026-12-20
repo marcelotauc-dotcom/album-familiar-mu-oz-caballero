@@ -149,19 +149,22 @@
     const panelArchivo = document.getElementById('panelArchivo');
     const panelAR = document.getElementById('panelAR');
 
-    btnArchivo.addEventListener('click', () => {
+    function mostrarArchivo() {
       panelArchivo.classList.remove('hidden');
       panelAR.classList.add('hidden');
       btnArchivo.classList.remove('secondary');
       btnAR.classList.add('secondary');
-    });
+    }
 
-    btnAR.addEventListener('click', () => {
+    function mostrarAR() {
       panelAR.classList.remove('hidden');
       panelArchivo.classList.add('hidden');
       btnAR.classList.remove('secondary');
       btnArchivo.classList.add('secondary');
-    });
+    }
+
+    btnArchivo.addEventListener('click', mostrarArchivo);
+    btnAR.addEventListener('click', mostrarAR);
   </script>
 </body>
 </html>
