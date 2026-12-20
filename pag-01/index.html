@@ -1,190 +1,167 @@
-{\rtf1\ansi\ansicpg1252\cocoartf2639
-\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\froman\fcharset0 Times-Roman;\f1\fmodern\fcharset0 Courier;}
-{\colortbl;\red255\green255\blue255;\red0\green0\blue0;}
-{\*\expandedcolortbl;;\cssrgb\c0\c0\c0;}
-\margl1440\margr1440\vieww11520\viewh8400\viewkind0
-\deftab720
-\pard\pardeftab720\partightenfactor0
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3.o Basico - Colegio Rosario Concha (8 anos)</title>
+  <style>
+    :root {
+      --bg: #121212;
+      --card: #1c1c1c;
+      --ink: #f4f1ea;
+      --muted: #b5afa4;
+      --line: #333;
+      --accent: #e5dec9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background: var(--bg);
+      color: var(--ink);
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+    }
+    .sheet {
+      width: 100%;
+      max-width: 540px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 22px;
+      box-shadow: 0 14px 36px rgba(0,0,0,.45);
+    }
+    .kicker {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 11px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    h1 { margin: 6px 0 4px; font-size: 24px; font-weight: normal; }
+    .meta {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+    .photo-box {
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      overflow: hidden;
+      background: #0d0d0d;
+      margin-bottom: 16px;
+    }
+    .photo-box img {
+      display: block;
+      width: 100%;
+      height: auto;
+      filter: grayscale(100%) contrast(1.06);
+    }
+    .actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    button, a.btn {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--accent);
+      background: var(--accent);
+      color: #141414;
+      text-align: center;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    button.secondary {
+      background: transparent;
+      color: var(--ink);
+      border-color: var(--line);
+    }
+    .panel {
+      border-top: 1px solid var(--line);
+      padding-top: 14px;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 14px;
+      line-height: 1.55;
+    }
+    .track {
+      background: #141414;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 12px;
+      margin-top: 12px;
+    }
+    .track small { color: var(--muted); display: block; margin-bottom: 6px; }
+    .hidden { display: none; }
+    .note { font-size: 12px; color: var(--muted); margin-top: 12px; }
+  </style>
+</head>
+<body>
+  <main class="sheet">
+    <div class="kicker">Pista de archivo · Pagina piloto</div>
+    <h1>Colegio Rosario Concha</h1>
+    <div class="meta">Calle Los Leones, Providencia · 3.o basico · 8 anos</div>
 
-\f0\fs24 \cf0 \expnd0\expndtw0\kerning0
-\outl0\strokewidth0 \strokec2 HTML\
-\
-\pard\pardeftab720\partightenfactor0
+    <div class="photo-box">
+      <img src="foto.jpg" alt="Retrato escolar en blanco y negro a los 8 anos" />
+    </div>
 
-\f1\fs26 \cf0 <!DOCTYPE html>\
-<html lang="es">\
-<head>\
-  <meta charset="UTF-8" />\
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />\
-  <title>3.\'ba B\'e1sico \'97 Colegio Rosario Concha (8 a\'f1os)</title>\
-  <style>\
-    :root \{\
-      --bg: #121212;\
-      --card: #1c1c1c;\
-      --ink: #f4f1ea;\
-      --muted: #b5afa4;\
-      --line: #333;\
-      --accent: #e5dec9;\
-    \}\
-    * \{ box-sizing: border-box; \}\
-    body \{\
-      margin: 0;\
-      font-family: Georgia, "Times New Roman", serif;\
-      background: var(--bg);\
-      color: var(--ink);\
-      padding: 20px;\
-      display: flex;\
-      justify-content: center;\
-    \}\
-    .sheet \{\
-      width: 100%;\
-      max-width: 540px;\
-      background: var(--card);\
-      border: 1px solid var(--line);\
-      border-radius: 14px;\
-      padding: 22px;\
-      box-shadow: 0 14px 36px rgba(0,0,0,.45);\
-    \}\
-    .kicker \{\
-      font-family: system-ui, -apple-system, sans-serif;\
-      font-size: 11px;\
-      letter-spacing: .14em;\
-      text-transform: uppercase;\
-      color: var(--muted);\
-    \}\
-    h1 \{\
-      margin: 6px 0 4px;\
-      font-size: 24px;\
-      font-weight: normal;\
-    \}\
-    .meta \{\
-      font-family: system-ui, -apple-system, sans-serif;\
-      font-size: 13px;\
-      color: var(--muted);\
-      margin-bottom: 16px;\
-    \}\
-    .photo-box \{\
-      border: 1px solid var(--line);\
-      border-radius: 10px;\
-      overflow: hidden;\
-      background: #0d0d0d;\
-      margin-bottom: 16px;\
-    \}\
-    .photo-box img \{\
-      display: block;\
-      width: 100%;\
-      height: auto;\
-      filter: grayscale(100%) contrast(1.06);\
-    \}\
-    .actions \{\
-      display: grid;\
-      grid-template-columns: 1fr 1fr;\
-      gap: 10px;\
-      margin-bottom: 18px;\
-    \}\
-    button, a.btn \{\
-      font-family: system-ui, -apple-system, sans-serif;\
-      font-size: 14px;\
-      font-weight: 600;\
-      padding: 12px 14px;\
-      border-radius: 10px;\
-      border: 1px solid var(--accent);\
-      background: var(--accent);\
-      color: #141414;\
-      text-align: center;\
-      text-decoration: none;\
-      cursor: pointer;\
-    \}\
-    button.secondary \{\
-      background: transparent;\
-      color: var(--ink);\
-      border-color: var(--line);\
-    \}\
-    .panel \{\
-      border-top: 1px solid var(--line);\
-      padding-top: 14px;\
-      font-family: system-ui, -apple-system, sans-serif;\
-      font-size: 14px;\
-      line-height: 1.55;\
-    \}\
-    .track \{\
-      background: #141414;\
-      border: 1px solid var(--line);\
-      border-radius: 10px;\
-      padding: 12px;\
-      margin-top: 12px;\
-    \}\
-    .track small \{ color: var(--muted); display: block; margin-bottom: 6px; \}\
-    .hidden \{ display: none; \}\
-    .note \{\
-      font-size: 12px;\
-      color: var(--muted);\
-      margin-top: 12px;\
-    \}\
-  </style>\
-</head>\
-<body>\
-  <main class="sheet">\
-    <div class="kicker">Pista de archivo \'b7 P\'e1gina piloto</div>\
-    <h1>Colegio Rosario Concha</h1>\
-    <div class="meta">Calle Los Leones, Providencia \'b7 3.\'ba b\'e1sico \'b7 8 a\'f1os</div>\
-\
-    <div class="photo-box">\
-      <!-- Guarda tu foto como foto.jpg en la misma carpeta que este archivo -->\
-      <img src="foto.jpg" alt="Retrato escolar en blanco y negro a los 8 a\'f1os" />\
-    </div>\
-\
-    <div class="actions">\
-      <button id="btnArchivo" type="button">Modo Archivo</button>\
-      <button id="btnAR" class="secondary" type="button">Ver cobrar vida (AR)</button>\
-    </div>\
-\
-    <section id="panelArchivo" class="panel">\
-      <strong>Banda sonora:</strong> \'abLa voz de los '80\'bb \'97 Los Prisioneros\
-      <div class="track">\
-        <small>Audio local opcional (si agregas <code>audio.mp3</code> en la carpeta):</small>\
-        <audio controls preload="none" style="width:100%;">\
-          <source src="audio.mp3" type="audio/mpeg" />\
-        </audio>\
-        <div class="note">\
-          Si no subes un archivo MP3 propio (por derechos o espacio), puedes abrir la canci\'f3n en tu reproductor habitual:\
-          <a href="https://open.spotify.com/search/La%20voz%20de%20los%2080%20Los%20Prisioneros" target="_blank" rel="noopener" style="color:#e5dec9;">Buscar en Spotify</a>.\
-        </div>\
-      </div>\
-      <p class="note">\
-        Espacio para tu an\'e9cdota: escribe aqu\'ed qu\'e9 recuerdas de ese curso, tu profesora o el recreo.\
-      </p>\
-    </section>\
-\
-    <section id="panelAR" class="panel hidden">\
-      <strong>Realidad Aumentada (MindAR.js)</strong>\
-      <p class="note">\
-        Esta pesta\'f1a queda lista para enlazar tu escena autoalojada (por ejemplo <code>ar-01.html</code>) cuando generes el marcador <code>.mind</code> de esta foto, sin depender de l\'edmites de vistas de terceros.\
-      </p>\
-      <a class="btn" href="ar-01.html">Abrir c\'e1mara AR de esta foto</a>\
-    </section>\
-  </main>\
-\
-  <script>\
-    const btnArchivo = document.getElementById('btnArchivo');\
-    const btnAR = document.getElementById('btnAR');\
-    const panelArchivo = document.getElementById('panelArchivo');\
-    const panelAR = document.getElementById('panelAR');\
-\
-    btnArchivo.addEventListener('click', () => \{\
-      panelArchivo.classList.remove('hidden');\
-      panelAR.classList.add('hidden');\
-      btnArchivo.classList.remove('secondary');\
-      btnAR.classList.add('secondary');\
-    \});\
-\
-    btnAR.addEventListener('click', () => \{\
-      panelAR.classList.remove('hidden');\
-      panelArchivo.classList.add('hidden');\
-      btnAR.classList.remove('secondary');\
-      btnArchivo.classList.add('secondary');\
-    \});\
-  </script>\
-</body>\
-</html>\
-}
+    <div class="actions">
+      <button id="btnArchivo" type="button">Modo Archivo</button>
+      <button id="btnAR" class="secondary" type="button">Ver cobrar vida (AR)</button>
+    </div>
+
+    <section id="panelArchivo" class="panel">
+      <strong>Banda sonora:</strong> "La voz de los '80" - Los Prisioneros
+      <div class="track">
+        <small>Audio local opcional (si agregas audio.mp3 en la carpeta):</small>
+        <audio controls preload="none" style="width:100%;">
+          <source src="audio.mp3" type="audio/mpeg" />
+        </audio>
+        <div class="note">
+          Buscar en Spotify:
+          <a href="https://open.spotify.com/search/La%20voz%20de%20los%2080%20Los%20Prisioneros" target="_blank" rel="noopener" style="color:#e5dec9;">La voz de los '80</a>.
+        </div>
+      </div>
+      <p class="note">
+        Espacio para tu anecdota: escribe aqui que recuerdas de ese curso, tu profesora o el recreo.
+      </p>
+    </section>
+
+    <section id="panelAR" class="panel hidden">
+      <strong>Realidad Aumentada (MindAR.js)</strong>
+      <p class="note">
+        Listo para enlazar tu escena autoalojada (por ejemplo ar-01.html) cuando generes el marcador .mind de esta foto.
+      </p>
+      <a class="btn" href="ar-01.html">Abrir camara AR de esta foto</a>
+    </section>
+  </main>
+
+  <script>
+    const btnArchivo = document.getElementById('btnArchivo');
+    const btnAR = document.getElementById('btnAR');
+    const panelArchivo = document.getElementById('panelArchivo');
+    const panelAR = document.getElementById('panelAR');
+
+    btnArchivo.addEventListener('click', () => {
+      panelArchivo.classList.remove('hidden');
+      panelAR.classList.add('hidden');
+      btnArchivo.classList.remove('secondary');
+      btnAR.classList.add('secondary');
+    });
+
+    btnAR.addEventListener('click', () => {
+      panelAR.classList.remove('hidden');
+      panelArchivo.classList.add('hidden');
+      btnAR.classList.remove('secondary');
+      btnArchivo.classList.add('secondary');
+    });
+  </script>
+</body>
+</html>
