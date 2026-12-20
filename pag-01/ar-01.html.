@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Camara AR en preparacion - 3.o Basico</title>
+  <style>
+    :root {
+      --bg: #121212;
+      --card: #1c1c1c;
+      --ink: #f4f1ea;
+      --muted: #b5afa4;
+      --line: #333;
+      --accent: #e5dec9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background: var(--bg);
+      color: var(--ink);
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+      min-height: 100vh;
+      align-items: center;
+    }
+    .card {
+      width: 100%;
+      max-width: 480px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 24px;
+      box-shadow: 0 14px 36px rgba(0,0,0,.45);
+      text-align: center;
+    }
+    .tag {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 11px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    h1 { margin: 0 0 10px; font-size: 22px; font-weight: normal; }
+    p {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--muted);
+      margin: 0 0 20px;
+    }
+    a.btn {
+      display: inline-block;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 12px 18px;
+      border-radius: 10px;
+      background: var(--accent);
+      color: #141414;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="tag">Realidad Aumentada · En preparacion</div>
+    <h1>Escena AR de esta foto</h1>
+    <p>
+      El marcador de esta pagina aun esta en proceso. Cuando este listo, aqui se abrira la camara para dar vida al retrato de 3.o basico.
+    </p>
+    <a class="btn" href="./">Volver a la ficha</a>
+  </main>
+</body>
+</html>
