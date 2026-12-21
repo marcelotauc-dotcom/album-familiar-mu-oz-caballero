@@ -22,19 +22,30 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
       pointer-events: none;
     }
-    .pill, a.back {
+    .hud-right {
+      display: flex;
+      gap: 8px;
       pointer-events: auto;
-      background: rgba(20, 20, 20, 0.85);
+    }
+    .pill, button, a.back {
+      pointer-events: auto;
+      background: rgba(20, 20, 20, 0.88);
       color: #f4f1ea;
-      border: 1px solid #444;
+      border: 1px solid #555;
       border-radius: 999px;
       padding: 9px 14px;
       font-size: 13px;
       text-decoration: none;
       backdrop-filter: blur(6px);
+      cursor: pointer;
+    }
+    button.active {
+      background: #2f5d46;
+      border-color: #67b38b;
+      color: #fff;
     }
     a.back {
       background: #e5dec9;
@@ -47,8 +58,13 @@
 <body>
   <div class="hud">
     <div class="pill">Apunta a tu foto de 3.o basico</div>
-    <a class="back" href="./">Volver</a>
+    <div class="hud-right">
+      <button id="audioBtn" type="button">Musica</button>
+      <a class="back" href="./">Volver</a>
+    </div>
   </div>
+
+  <audio id="bgMusic" src="./audio.mp3" loop preload="metadata"></audio>
 
   <a-scene
     mindar-image="imageTargetSrc: ./targets.mind; uiScanning: yes; uiError: yes;"
@@ -57,24 +73,84 @@
     vr-mode-ui="enabled: false"
     device-orientation-permission-ui="enabled: false"
   >
+    <a-assets>
+      <img id="fotoRetrato" src="./foto.jpg" crossorigin="anonymous" />
+    </a-assets>
+
     <a-camera position="0 0 0" look-controls="enabled: false"></a-camera>
 
-    <a-entity mindar-image-target="targetIndex: 0">
+    <a-entity id="target0" mindar-image-target="targetIndex: 0">
+      <!-- Marco base sutil -->
       <a-plane
-        position="0 0 0.02"
-        width="1.05"
-        height="0.34"
-        color="#141414"
-        opacity="0.88"
+        position="0 0.14 0.02"
+        width="0.96"
+        height="1.12"
+        color="#e5dec9"
+        material="transparent: true; opacity: 0.22"
       ></a-plane>
-      <a-text
-        value="3.o BASICO · 1997\nColegio Rosario Concha\n\"La voz de los '80\""
-        align="center"
-        color="#f4f1ea"
-        position="0 0.02 0.04"
-        width="1.9"
-      ></a-text>
+
+      <!-- Imagen flotando hacia adelante -->
+      <a-image
+        src="#fotoRetrato"
+        width="0.9"
+        height="1.05"
+        position="0 0.14 0.16"
+        animation="property: position; from: 0 0.14 0.14; to: 0 0.20 0.28; dir: alternate; dur: 2200; loop: true; easing: easeInOutSine"
+      ></a-image>
+
+      <!-- Resena fija debajo de la imagen, con margen limpio -->
+      <a-entity position="0 -0.68 0.12">
+        <a-plane width="1.18" height="0.38" color="#141414" opacity="0.94"></a-plane>
+        <a-text
+          value="3.o BASICO · 1997 · Colegio Rosario Concha\nResena: Recuerdo escolar al ritmo de\nLa voz de los '80 - Los Prisioneros"
+          align="center"
+          color="#f4f1ea"
+          position="0 0 0.02"
+          width="1.65"
+          wrap-count="38"
+        ></a-text>
+      </a-entity>
     </a-entity>
   </a-scene>
+
+  <script>
+    const audio = document.getElementById('bgMusic');
+    const btn = document.getElementById('audioBtn');
+    const target = document.getElementById('target0');
+    let musicaActiva = false;
+    let audioDisponible = true;
+
+    audio.addEventListener('error', () => {
+      audioDisponible = false;
+      btn.textContent = 'Sin audio.mp3';
+    });
+
+    async function toggleAudio() {
+      if (!audioDisponible) return;
+      try {
+        if (audio.paused) {
+          await audio.play();
+          musicaActiva = true;
+          btn.textContent = 'Pausar';
+          btn.classList.add('active');
+        } else {
+          audio.pause();
+          musicaActiva = false;
+          btn.textContent = 'Musica';
+          btn.classList.remove('active');
+        }
+      } catch (e) {
+        btn.textContent = 'Reintentar';
+      }
+    }
+
+    btn.addEventListener('click', toggleAudio);
+
+    target.addEventListener('targetFound', () => {
+      if (musicaActiva && audioDisponible && audio.paused) {
+        audio.play().catch(() => {});
+      }
+    });
+  </script>
 </body>
 </html>
